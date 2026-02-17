@@ -1,0 +1,64 @@
+/* ベース */
+body {
+  margin: 0;
+  font-family: "Noto Serif JP",serif;
+  background: #111;
+  color: #eee;
+  line-height: 1.0;
+}
+
+/* ヘッダー */
+.logo {
+  margin: 0;
+  font-size: 28px;
+  color: #d4af37; /* 金色 */
+  letter-spacing: 4px;
+}
+
+.nav a {
+  color: #eee;
+  margin-right: 20px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.nav a:hover {
+  color: #d4af37;
+}
+
+/* レイアウト（スマホ） */
+.container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* 記事カード */
+.post {
+  background: #1a1a1a;
+  padding: 20px;
+  border-left: 4px solid #d4af37;
+}
+
+/* サイドバー */
+.sidebar {
+  background: #1a1a1a;
+  padding: 20px;
+  border-left: 4px solid #b33a3a; /* 朱色 */
+}
+
+/* フッター */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  border-top: 1px solid #444;
+}
+
+/* タブレット以上 */
+@media(min-width: 700px) {
+  .container {
+    grid-template-columns: 2fr 1fr;
+  }
+}
